@@ -1,16 +1,20 @@
-# Introduction to Git and GitHub
+# Paradise Nursery Shopping Application
 
-## Simple Interest Calculator
+Paradise Nursery is an online plant shop built with React and Redux Toolkit.
 
-A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
+## Features
+- Landing page with company name, short description, background image and a "Get Started" button
+- About Us section describing the company
+- Product listing page with 3 plant categories and 6 plants in each (image, name, description, price)
+- "Add to Cart" buttons that add the plant, disable themselves once added, and update the cart icon count
+- Navbar with Home, Plants and Cart links on the product and cart pages
+- Shopping cart page with thumbnails, unit price, per-item subtotal, total amount, +/- quantity buttons, delete, checkout ("Coming Soon") and continue shopping
 
+## Tech
+React, Redux Toolkit, React Redux, Vite
+
+## Run locally
 ```
-Input:
-   p, principal amount
-   t, time period in years
-   r, annual rate of interest
-Output
-   simple interest = p*t*r
+npm install
+npm run dev
 ```
-
-_© 2022 XYZ, Inc._
